@@ -1,0 +1,1 @@
+Pretendo ingressar na area, fazer o ProProfissao, e continuar estudando programacao na faculdade.
