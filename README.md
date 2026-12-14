@@ -1,1 +1,0 @@
-# meu nome e leandro da conceicao vicente gil, sou da turma 21
